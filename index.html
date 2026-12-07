@@ -1,0 +1,196 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+        }
+
+        header {
+            background: #25245e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #39377d;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 15px;
+            gap: 10px;
+        }
+
+        nav button {
+            background: transparent;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        nav button:hover,
+        nav button.active {
+            background: white;
+            color: #25245e;
+            border-radius: 5px;
+        }
+
+        .page {
+            display: none;
+            background: white;
+            max-width: 850px;
+            min-height: 350px;
+            margin: 50px auto;
+            padding: 60px 40px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        h2 {
+            color: #25245e;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        ul {
+            list-style-position: inside;
+            line-height: 2.5;
+            font-size: 18px;
+        }
+
+        footer {
+            background: #25245e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>MY PORTFOLIO</h1>
+    <p>Welcome to My Personal Website</p>
+</header>
+
+<nav>
+    <button class="active" onclick="showPage('home', this)">Home</button>
+    <button onclick="showPage('about', this)">About</button>
+    <button onclick="showPage('education', this)">Education</button>
+    <button onclick="showPage('skills', this)">Skills</button>
+    <button onclick="showPage('projects', this)">Projects</button>
+    <button onclick="showPage('contact', this)">Contact</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="page active">
+    <h2>Hello, I'm Kaviya!</h2>
+    <p>First Year Computer Science Engineering Student</p>
+    <p>Welcome to my personal portfolio website.</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="page">
+    <h2>About Me</h2>
+    <p>
+        I am a first-year Computer Science Engineering student.
+        I am interested in programming and learning new technologies.
+        My goal is to improve my technical skills and participate in hackathons.
+    </p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="page">
+    <h2>Education</h2>
+    <p>B.E. Computer Science and Engineering</p>
+    <p>First Year</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="page">
+    <h2>My Skills</h2>
+    <ul>
+        <li>C++ Programming</li>
+        <li>HTML Basics</li>
+        <li>Problem Solving</li>
+        <li>Communication</li>
+        <li>japanese beginner</li>
+    </ul>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="page">
+    <h2>My Projects</h2>
+    <h3>SchemePath</h3>
+    <p>
+        A scholarship assistance platform designed to help
+        students discover and apply for scholarships easily.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="page">
+    <h2>Contact Me</h2>
+    <p>Email: kaviyagk85@gmail.com </p>
+    <p>LinkedIn:  https://www.linkedin.com/in/kaviya-g-kaviya-g</p>
+    <p>GitHub:  https://github.com/kaviyagk2009</p>
+</section>
+
+<footer>
+    <p>© 2026 Kaviya | My Portfolio</p>
+</footer>
+
+<script>
+
+    function showPage(pageId, button) {
+
+        // Hide all sections
+        let pages = document.querySelectorAll(".page");
+
+        pages.forEach(function(page) {
+            page.classList.remove("active");
+        });
+
+        // Show selected section
+        document.getElementById(pageId).classList.add("active");
+
+        // Remove active button
+        let buttons = document.querySelectorAll("nav button");
+
+        buttons.forEach(function(btn) {
+            btn.classList.remove("active");
+        });
+
+        // Highlight clicked button
+        button.classList.add("active");
+    }
+
+</script>
+
+</body>
+</html>
+       
+       
